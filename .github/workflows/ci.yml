@@ -1,0 +1,13 @@
+name: C build and tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: make CFLAGS="-std=c11 -Wall -Wextra -Wpedantic -Werror -O2" test
