@@ -1,0 +1,4 @@
+/encoder
+/decoder
+*.o
+__pycache__/
